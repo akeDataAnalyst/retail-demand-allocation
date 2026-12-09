@@ -1,5 +1,5 @@
 # **Gulf Tourism-Sensitive Demand Forecasting & Scarcity-Aware Allocation Planner**
-
+[![Live Demo](https://img.shields.io/badge/Streamlit-Live%20Demo-brightgreen)](https://retail-demand-allocation-espgxteuswk5ajhxlnmcg3.streamlit.app/)
 ---
 
 ## **Description**
