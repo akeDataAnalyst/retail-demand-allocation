@@ -1,0 +1,123 @@
+scarcity_tiers:
+  Icon_High_Desirability:
+    label: Icon / High-Desirability
+    forecast_quantile: P10
+    peak_forecast_quantile: P10
+    ldc_holdback_share: 0.20
+    prioritize_client_coverage: true
+    allow_public_markdown: false
+    target_availability_rate: 0.65
+    max_store_weekly_cap:
+      Tier_1_Flagship: 3
+      Tier_2_Clientele: 2
+      Tier_3_Boutique: 1
+    min_presentation_stock:
+      Tier_1_Flagship: 1
+      Tier_2_Clientele: 1
+      Tier_3_Boutique: 0
+
+  Client_Specific:
+    label: Client-Specific
+    forecast_quantile: P50
+    peak_forecast_quantile: P50
+    ldc_holdback_share: 0.00
+    prioritize_client_coverage: true
+    allow_public_markdown: false
+    target_availability_rate: 0.95
+    max_store_weekly_cap:
+      Tier_1_Flagship: 6
+      Tier_2_Clientele: 4
+      Tier_3_Boutique: 2
+    min_presentation_stock:
+      Tier_1_Flagship: 0
+      Tier_2_Clientele: 0
+      Tier_3_Boutique: 0
+
+  Core_Permanent:
+    label: Core Permanent
+    forecast_quantile: P50
+    peak_forecast_quantile: P90
+    ldc_holdback_share: 0.10
+    prioritize_client_coverage: false
+    allow_public_markdown: false
+    target_availability_rate: 0.92
+    max_store_weekly_cap:
+      Tier_1_Flagship: 25
+      Tier_2_Clientele: 16
+      Tier_3_Boutique: 10
+    min_presentation_stock:
+      Tier_1_Flagship: 4
+      Tier_2_Clientele: 3
+      Tier_3_Boutique: 2
+
+  Seasonal_Temporal:
+    label: Seasonal Temporal
+    forecast_quantile: P50
+    peak_forecast_quantile: P50
+    ldc_holdback_share: 0.05
+    prioritize_client_coverage: false
+    allow_public_markdown: false
+    target_availability_rate: 0.85
+    end_of_season_cutoff_weeks: 4
+    max_store_weekly_cap:
+      Tier_1_Flagship: 14
+      Tier_2_Clientele: 9
+      Tier_3_Boutique: 5
+    min_presentation_stock:
+      Tier_1_Flagship: 2
+      Tier_2_Clientele: 2
+      Tier_3_Boutique: 1
+
+  End_of_Life:
+    label: End-of-Life
+    forecast_quantile: P10
+    peak_forecast_quantile: P10
+    ldc_holdback_share: 0.00
+    prioritize_client_coverage: false
+    allow_public_markdown: false
+    destocking_action: inter_store_transfer_or_private_archive
+    target_availability_rate: 0.50
+    max_store_weekly_cap:
+      Tier_1_Flagship: 4
+      Tier_2_Clientele: 3
+      Tier_3_Boutique: 2
+    min_presentation_stock:
+      Tier_1_Flagship: 0
+      Tier_2_Clientele: 0
+      Tier_3_Boutique: 0
+
+allocation_weights:
+  client_demand_coverage: 0.35
+  expected_sell_through: 0.30
+  store_strategic_tier: 0.20
+  tourism_shock_resilience: 0.15
+
+metiers:
+  - name: Leather Goods
+    artisan_constraint_factor: 0.55
+    avg_unit_price_aed: 34000
+    local_client_resilience: 0.92
+  - name: Silk & Textiles
+    artisan_constraint_factor: 0.90
+    avg_unit_price_aed: 2400
+    local_client_resilience: 0.78
+  - name: Ready-to-Wear
+    artisan_constraint_factor: 0.75
+    avg_unit_price_aed: 14500
+    local_client_resilience: 0.85
+  - name: Watches
+    artisan_constraint_factor: 0.65
+    avg_unit_price_aed: 28000
+    local_client_resilience: 0.88
+  - name: Jewelry
+    artisan_constraint_factor: 0.60
+    avg_unit_price_aed: 42000
+    local_client_resilience: 0.94
+  - name: Home & Equestrian
+    artisan_constraint_factor: 0.80
+    avg_unit_price_aed: 9500
+    local_client_resilience: 0.90
+  - name: Beauty & Fragrance
+    artisan_constraint_factor: 0.95
+    avg_unit_price_aed: 650
+    local_client_resilience: 0.72

@@ -1,0 +1,55 @@
+scenarios:
+  baseline:
+    name: Baseline Plan
+    description: Standard demand trajectory with normal GCC flight traffic and tourism seasonality.
+    tourism_change_pct: 0.00
+    mall_footfall_change_pct: 0.00
+    flight_capacity_change_pct: 0.00
+    local_vip_resilience_multiplier: 1.00
+    reallocate_to_local_categories: false
+
+  ramadan_eid_peak:
+    name: Ramadan & Eid Gifting Surge
+    description: High regional gifting velocity across Leather Goods, Jewelry, Home, and Silk.
+    tourism_change_pct: 0.12
+    mall_footfall_change_pct: 0.22
+    flight_capacity_change_pct: 0.10
+    local_vip_resilience_multiplier: 1.25
+    reallocate_to_local_categories: true
+
+  winter_tourist_peak:
+    name: Winter Luxury Tourism Peak
+    description: Surge in international visitors across Dubai Mall and Mall of the Emirates.
+    tourism_change_pct: 0.30
+    mall_footfall_change_pct: 0.25
+    flight_capacity_change_pct: 0.20
+    local_vip_resilience_multiplier: 1.00
+    reallocate_to_local_categories: false
+
+  geopolitical_tourism_shock:
+    name: Geopolitical Shock (-40% Tourism / -30% Mall Traffic)
+    description: Sharp regional travel contraction reducing UAE tourist-mall demand while reallocating scarce stock toward resilient local-client stores and categories.
+    tourism_change_pct: -0.40
+    mall_footfall_change_pct: -0.30
+    flight_capacity_change_pct: -0.35
+    local_vip_resilience_multiplier: 1.05
+    reallocate_to_local_categories: true
+    resilient_metiers:
+      - Leather Goods
+      - Jewelry
+      - Watches
+      - Ready-to-Wear
+      - Home & Equestrian
+
+  severe_regional_disruption:
+    name: Severe Regional Disruption (-50% Tourism / -40% Mall Traffic)
+    description: Extended air-corridor disruption with strict LDC holdback and local-VIP prioritization.
+    tourism_change_pct: -0.50
+    mall_footfall_change_pct: -0.40
+    flight_capacity_change_pct: -0.45
+    local_vip_resilience_multiplier: 0.98
+    reallocate_to_local_categories: true
+    resilient_metiers:
+      - Leather Goods
+      - Jewelry
+      - Watches
